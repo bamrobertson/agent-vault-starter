@@ -46,6 +46,8 @@ Demonstrate the result; avoid unsupported time-saving claims.
 
 ## Inspiration brands and our editorial direction
 
+[Four-style website mockup](website-mockup.html) — blue + mocha, pink + orange, butter + cherry and lilac + plum, using Bree’s supplied colour references. A one-page interactive design study; no final brand choice implied.
+
 **AI worth your attention. Small wins you can actually try.**
 
 The intended feeling: “I understand this. I can try something. These are my people.” Bree supported this direction on 22 December and requested its addition to the brief for Sophia. Execution remains for joint discussion.
