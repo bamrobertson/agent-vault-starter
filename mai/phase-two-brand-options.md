@@ -87,3 +87,10 @@ Public pages checked 22 December 2026. These observations describe what is offer
 - Which of the later options attracts actual audience interest?
 
 Current recommendation: **a weekly debrief to return to, a shelf of useful things to take, and a live experience to join.**
+
+
+## Wednesday Wow Woman — new content pillar
+
+Bree requested an inspiring-woman Q&A pillar. Working title: **Wednesday Wow Woman**. Meet a woman in marketing, AI, creativity or freelancing through five short questions: what she is figuring out; a brave career move; where AI helps and where her own judgement matters; a mistake and lesson; and what she would tell a tired girlie still showing up.
+
+Post format: guest portrait and a strong quote, a short introduction, five Q&A slides, one useful takeaway and “Who should we meet next?” Start with one guest on a Wednesday, then choose a realistic rhythm together. Reuse an approved interview in the later newsletter. Guest selection, quotes, photos and EN/DE adaptation need agreement; no interview or weekly schedule is booked.

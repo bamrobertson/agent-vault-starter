@@ -1,6 +1,13 @@
-# MAI — January 2027 roadmap
+---
+brand_id: bree
+status: active
+updated: 2026-12-22
+library_revision: 943ae03a181c91f90aeae7ad9daea2eb7a99a24c
+---
 
-[Open the branded pitch](index.html) · [Daily content calendar](january-content-calendar.csv) · Updated with Bree’s feedback, 22 December 2026
+# January 2027 — big AI sisters pitch and roadmap
+
+[Open the branded pitch](pitch.html) · [Daily content calendar](january-content-calendar.csv) · Bree-confirmed direction, 22 December 2026
 
 Source: Bree’s grill-me interview and subsequent pitch feedback on 22 December 2026. Audience, concepts, visual identity and themes are agreed. The build plan and Bree’s growth goals are now work in progress; names, responsibilities and execution details are for discussion together.
 
@@ -46,7 +53,7 @@ Demonstrate the result; avoid unsupported time-saving claims.
 
 ## Inspiration brands and our editorial direction
 
-[Website mockup — editorial remix](website-mockup.html) — revised in the original MAI colours with pop-culture-inspired stories, a magazine cover grid, original editorial imagery and group-chat elements. [Earlier five-colour study](website-colour-study.html?style=original) retained for comparison.
+[Website mockup — editorial remix](website-mockup.html) — revised in the original MAI colours with pop-culture-inspired stories, a magazine cover grid, original editorial imagery and group-chat elements. The earlier five-colour study is retained for comparison.
 
 **AI worth your attention. Small wins you can actually try.**
 
@@ -67,7 +74,7 @@ Use the four existing January news slots as a proposed pilot. Review useful repl
 
 ### Two illustrative posts
 
-Full visual mockups, English captions and suggested German adaptations are in the [pitch’s example-post section](index.html#example-posts).
+Full visual mockups, English captions and suggested German adaptations are in the [pitch’s example-post section](pitch.html#example-posts).
 
 1. **Another AI launch. Should you give a shit?** A lilac headline card introducing the news format: a few updates, relevance to actual work, an honest testing status and a small action. Invite readers to name an AI topic they want explained.
 2. **Before AI writes your brief, let it question it.** A cream/coral prompt card: ask AI to identify gaps in a campaign brief, separate facts from missing information and avoid inventing answers. Readers check the suggestions themselves. This is an experiment to try, with no claimed test result.
@@ -184,7 +191,7 @@ Choose the community name; agree her cadence and how ideas move between English 
 - [Buffer posting-frequency study](https://buffer.com/resources/how-often-to-post-on-linkedin/): observational analysis of over two million posts from 94,000+ accounts; higher-frequency weeks were associated with stronger per-post results. This does not establish causation or predict our doubling target. Daily posting is Bree’s choice.
 - [n8n ambassador programme](https://ambassadors.n8n.io/become-an-ambassador): currently emphasises local community/events, 12+ months using n8n, at least three events a year and a year’s involvement; it describes these as guideposts. January can build an evidence portfolio; eligibility and acceptance are not established. Verify experience and current criteria before applying.
 
-Research checked 22 December 2026. The public sources above were read directly during the interview. 
+Research checked 22 December 2026. This private plan uses locally committed shared knowledge revision 943ae03; online knowledge-cache freshness was not checked. The public sources above were read directly during the interview. No group, account connection, workshop, post, invitation or ambassador application was created or sent by preparing these materials.
 
 ## After January — phase two exploration
 
@@ -193,3 +200,10 @@ Bree suggested a weekly roundup newsletter in phase two, after January. Proposed
 Complement it with five verified resources from January on a Steal This Shelf and one Bring Your Mess live-session test if capacity allows. Later possibilities: a Berlin laptop club, Dear MAI question column, pop-culture explainers, reader wins, guest workflows, Instagram repurposing, digital brand objects and practical team workshops. Select the next experiment from real interest.
 
 [Read the phase-two brand options](phase-two-brand-options.md). These are exploration proposals, not scheduled launches or a change to January’s commitments.
+
+
+## Wednesday Wow Woman — new content pillar
+
+Bree requested an inspiring-woman Q&A pillar. Working title: **Wednesday Wow Woman**. Meet a woman in marketing, AI, creativity or freelancing through five short questions: what she is figuring out; a brave career move; where AI helps and where her own judgement matters; a mistake and lesson; and what she would tell a tired girlie still showing up.
+
+Post format: guest portrait and a strong quote, a short introduction, five Q&A slides, one useful takeaway and “Who should we meet next?” Start with one guest on a Wednesday, then choose a realistic rhythm together. Reuse an approved interview in the later newsletter. Guest selection, quotes, photos and EN/DE adaptation need agreement; no interview or weekly schedule is booked.
