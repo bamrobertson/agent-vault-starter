@@ -46,7 +46,11 @@ Demonstrate the result; avoid unsupported time-saving claims.
 
 ## Bree’s goals — work in progress
 
-Growth goals and their measures are open to discussion. The earlier doubling ambition is now shown as **2×?** rather than a settled target. Define the ambition, starting point and a useful way to track progress together; there is no final scorecard in this prep plan.
+- **2× my followers by 31 January — work in progress.**
+- **Increase engagement — work in progress.**
+- **10 people at our first meetup in Berlin — work in progress.**
+
+These are working goals. Starting follower count, exact engagement measures and the meetup date/arrangements still need to be refined; no attendance is claimed.
 
 Bree’s n8n ambassador ambition remains part of the wider direction. The programme’s fit and criteria still need checking against her actual experience. Workshops remain a longer-term idea, with timing to discuss.
 
