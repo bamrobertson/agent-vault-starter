@@ -185,3 +185,11 @@ Choose the community name; agree her cadence and how ideas move between English 
 - [n8n ambassador programme](https://ambassadors.n8n.io/become-an-ambassador): currently emphasises local community/events, 12+ months using n8n, at least three events a year and a year’s involvement; it describes these as guideposts. January can build an evidence portfolio; eligibility and acceptance are not established. Verify experience and current criteria before applying.
 
 Research checked 22 December 2026. The public sources above were read directly during the interview. 
+
+## After January — phase two exploration
+
+Bree suggested a weekly roundup newsletter in phase two, after January. Proposed first version: The MAI Weekly Debrief, with three to five developments, relevance to marketing work, one honest experiment and a small thing to try. Start with a proposed four-issue pilot after January; timing, English/German responsibilities and available weekly capacity remain to agree.
+
+Complement it with five verified resources from January on a Steal This Shelf and one Bring Your Mess live-session test if capacity allows. Later possibilities: a Berlin laptop club, Dear MAI question column, pop-culture explainers, reader wins, guest workflows, Instagram repurposing, digital brand objects and practical team workshops. Select the next experiment from real interest.
+
+[Read the phase-two brand options](phase-two-brand-options.md). These are exploration proposals, not scheduled launches or a change to January’s commitments.
