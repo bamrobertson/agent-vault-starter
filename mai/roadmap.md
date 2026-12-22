@@ -46,7 +46,7 @@ Demonstrate the result; avoid unsupported time-saving claims.
 
 ## Inspiration brands and our editorial direction
 
-[Four-style website mockup](website-mockup.html) — blue + mocha, pink + orange, butter + cherry and lilac + plum, using Bree’s supplied colour references. A one-page interactive design study; no final brand choice implied.
+[Five-style website mockup](website-mockup.html) — blue + mocha, pink + orange, butter + cherry, lilac + plum and the original MAI colours, using Bree’s supplied colour references. A one-page interactive design study; no final brand choice implied.
 
 **AI worth your attention. Small wins you can actually try.**
 
