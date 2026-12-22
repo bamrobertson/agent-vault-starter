@@ -44,6 +44,35 @@ This worked. Here is how to try it. Useful, repeatable improvements with the ste
 
 Demonstrate the result; avoid unsupported time-saving claims.
 
+## Inspiration brands and our editorial direction
+
+**AI worth your attention. Small wins you can actually try.**
+
+The intended feeling: “I understand this. I can try something. These are my people.” Bree supported this direction on 22 December and requested its addition to the brief for Sophia. Execution remains for joint discussion.
+
+| Reference | What we take from it | Our translation |
+|---|---|---|
+| [Shit You Should Care About](https://www.shityoushouldcareabout.com/explore) | Accessible news with a recognisable human voice, humour and culture. | Explain AI like ourselves, with opinions and everyday examples. |
+| [GOODnews](https://goodnews.eu/about/) | Six handpicked constructive stories per weekday edition; English and German pages. | A small selection, a clear stopping point and a regular reason to return. |
+| [The GIST](https://www.thegistsports.com/about) | Welcoming, inclusive coverage with context. | Women belong in the AI conversation; beginner questions are welcome. |
+| [Good Good Good](https://www.goodgoodgood.co/about) and [Positive News](https://www.positive.news/about/) | Hope, action and evidence-based constructive reporting. | Give people a manageable first step, with honest limitations. |
+
+Our own experiments are the distinctive ingredient: connect an update to actual marketing work. Use existing Haley branding and adapt one shared source brief into Bree’s English and Sophia’s German voice. Attribute tests to whoever performed them.
+
+Proposed **AI news, big-sister edition**: up to three relevant developments, one actual test with a limitation, one small action/resource, and one community question. Verdicts: Worth a try / Keep an eye on it / You can skip this. Separately state whether we tested it and link the source.
+
+Use the four existing January news slots as a proposed pilot. Review useful replies, attempts, returning participants and production time before deciding whether to add a weekly newsletter. Reference brands’ formats are inspiration, not evidence of achievable growth or revenue.
+
+### Two illustrative posts
+
+Full visual mockups, English captions and suggested German adaptations are in the [pitch’s example-post section](index.html#example-posts).
+
+1. **Another AI launch. Should you give a shit?** A lilac headline card introducing the news format: a few updates, relevance to actual work, an honest testing status and a small action. Invite readers to name an AI topic they want explained.
+2. **Before AI writes your brief, let it question it.** A cream/coral prompt card: ask AI to identify gaps in a campaign brief, separate facts from missing information and avoid inventing answers. Readers check the suggestions themselves. This is an experiment to try, with no claimed test result.
+
+These are drafts for discussion, not published posts or reported results. Sophia’s wording and commitments remain hers to decide. Sources researched 22 December 2026.
+
+
 ## Bree’s goals — work in progress
 
 - **2× my followers by 31 January — work in progress.**
